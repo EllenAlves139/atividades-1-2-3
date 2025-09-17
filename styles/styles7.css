@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: blue;
+  color: white;
+  padding: 40px;
+  text-align: center;
+  font-size: 2em;
+  font-weight: bold;
+}
+
+.columns {
+  display: flex;
+ 
+}
+
+.column {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.left, .right {
+  background-color: lightblue;
+   height: 200px;
+  
+}
+
+.center {
+  background-color: pink;
+   height: 200px;
+}
+
+#footer {
+  background-color: purple;
+   height: 100px;
+   text-align: center;
+}

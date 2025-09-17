@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  background-color: #2e2e2e;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr 1fr;
+  grid-template-rows: 100px auto 100px;
+  gap: 10px;
+  height: 100vh;
+  padding: 10px;
+}
+
+.box {
+  color: white;
+  font-weight: bold;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Box 1 ocupa toda a primeira linha (colunas 1 a 4) */
+.box1 {
+  grid-column: 1 / 5;
+  grid-row: 1;
+  background-color: #f44336;
+}
+
+/* Box 2 ocupa da segunda à terceira linha na primeira coluna */
+.box2 {
+  grid-column: 1;
+  grid-row: 2 / 4;
+  background-color: #3f51b5;
+  border: 5px solid white;
+}
+
+/* Box 3 fica na segunda linha, segunda coluna */
+.box3 {
+  grid-column: 2;
+  grid-row: 2;
+  background-color: #ff9800;
+}
+
+/* Box 4 fica na segunda linha, terceira coluna */
+.box4 {
+  grid-column: 3;
+  grid-row: 2;
+  background-color: #4caf50;
+}
